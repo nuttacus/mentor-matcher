@@ -1,0 +1,41 @@
+*{box-sizing:border-box}
+body{
+  margin:0; padding:24px;
+  font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;
+  background:#0f172a;
+  color:#e2e8f0;
+}
+.card{
+  max-width:980px; margin:0 auto; background:#111827;
+  padding:24px; border-radius:14px;
+  box-shadow:0 10px 24px rgba(0,0,0,.35);
+  border:1px solid #1f2937;
+}
+h1{margin-top:0}
+.controls{
+  display:flex; gap:10px; flex-wrap:wrap; margin:10px 0 16px;
+}
+.btn{
+  background:#2563eb; border:0; color:#fff;
+  padding:10px 14px; border-radius:10px; cursor:pointer;
+}
+.btn:hover{filter:brightness(1.05)}
+.btn-tertiary{background:#374151}
+.out{
+  background:#0b1220; color:#c7d2fe; padding:14px; min-height:200px;
+  border-radius:10px; border:1px solid #263247; white-space:pre-wrap;
+}
+.form-section{
+  margin-top:20px; padding:16px; background:#0b1220; border:1px solid #263247;
+  border-radius:10px;
+}
+form{
+  display:grid; grid-template-columns:1fr; gap:8px;
+}
+input,select{
+  width:100%; padding:10px; border:1px solid #475569; border-radius:8px;
+  background:#111827; color:#e2e8f0; font:inherit;
+}
+form .btn{margin-top:8px; justify-self:start}
+#status{min-height:1.5em}
+.roster{white-space:pre-wrap; margin-bottom:0}
